@@ -136,7 +136,7 @@ npm start
 * Separation of concerns
 * Reusable components
 * API-driven development
-
+   
 
 ##  Future Enhancements
 
