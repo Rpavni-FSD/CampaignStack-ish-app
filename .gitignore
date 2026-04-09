@@ -1,0 +1,5 @@
+ish-app-fe/node_modules/
+ish-app-be/node_modules/
+
+ish-app-fe/.env
+ish-app-be/.env
